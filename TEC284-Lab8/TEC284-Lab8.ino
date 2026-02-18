@@ -20,12 +20,12 @@ void loop() {
   
   // put your main code here, to run repeatedly:
   if(buttonState == HIGH){
-    digitalWrite(7, LOW);
+    digitalWrite(7, HIGH);
     digitalWrite(6, LOW);
     digitalWrite(5, HIGH);
 
   }
-  else{
+  else if(buttonState == LOW){
     digitalWrite(5, HIGH);
     delay(5000);
 
@@ -39,6 +39,8 @@ void loop() {
     digitalWrite(7, HIGH);
     delay(8000);
     digitalWrite(7, LOW);
+
   }
+    buttonState = digitalRead(2);
 
 }
